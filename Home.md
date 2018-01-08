@@ -1,4 +1,5 @@
-Welcome to the sorting_algorithms wiki!
+
+На графиках приведено реальное время работы агоритма в зависимости от кол-ва элементов :
 
 ![](https://1.downloader.disk.yandex.ru/disk/7b56706fd5a3e28cbdf220c6e03b18bd6e91e118aef48a8811c4df457e3406bc/5a539d26/9Ks_sHpv0WTyny6h8Wn7spLrqHu8QnMXpmOevK3f-EeRO9IGCrPYbipJZ2GEGNUOAYkJ3owPOCdBUlGR2A0YJQ%3D%3D?uid=431152154&filename=InsertionSort1.png&disposition=inline&hash=&limit=0&content_type=image%2Fpng&fsize=44843&hid=bda9edd520133b87636909a4aaff4ded&media_type=image&tknv=v2&etag=72ac2abb2ae9fb4bc1128118532c659b)
 ![](https://4.downloader.disk.yandex.ru/disk/670896031c7217184b7e8fc5f9a8d6059fcc62276b9c6ddf1c8dd5f16dcc6801/5a53a06b/9Ks_sHpv0WTyny6h8Wn7soyTAhvIul3SnA99FSbBc6WEZ_A9-tfxnwAjBOx8l3tJm_nh0WnwSSKBBQ1ALMLBaA%3D%3D?uid=431152154&filename=SelectionSort%20%281%29.png&disposition=inline&hash=&limit=0&content_type=image%2Fpng&fsize=44846&hid=455488a42c6e27263e4f0da3db9e059a&media_type=image&tknv=v2&etag=19dc1f8615023d93fcac70157fa1d6dd)
